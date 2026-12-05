@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Свежая выпечка в Оше от Мастера</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <header id="header">
+        <nav>
+            <div class="logo">🥐 <span>Пекарня №1</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="nav-auth">
+                    <a href="#" class="auth-link login">Вход</a>
+                    <a href="#" class="auth-link signup">Регистрация</a>
+                </div>
+
+                <div class="cart-icon" id="cartBtn">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="cart-count">0</span>
+                </div>
+
+                <div class="burger" id="burgerBtn">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Боковая корзина -->
+    <div id="sideCart" class="side-cart">
+        <div class="cart-header">
+            <h3>Ваша корзина</h3>
+            <span class="close-cart">&times;</span>
+        </div>
+
+        <div class="cart-items-list">
+            <p class="empty-msg">В корзине пока пусто</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="total">Итого: <span id="totalPrice">0</span> сом</div>
+
+            <button id="clearCartBtn" class="btn secondary clear-btn">
+                Очистить корзину
+            </button>
+
+            <div class="payment-methods">
+                <p class="payment-title">Способ оплаты:</p>
+                <label>
+                    <input type="radio" name="payment" value="cash" checked> Наличными
+                </label>
+                <label>
+                    <input type="radio" name="payment" value="card"> Картой (терминал/перевод)
+                </label>
+            </div>
+
+            <button id="checkoutBtn" class="btn primary checkout-btn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div id="sideNav" class="mobile-nav">
+        <span class="close-nav"></span>
+        <ul class="mobile-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+        <div class="mobile-auth">
+            <a href="#" class="auth-link login mobile-login">Вход</a>
+            <a href="#" class="auth-link signup mobile-signup">Регистрация</a>
+        </div>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h1>Искусство настоящей выпечки</h1>
+            <p>Используем только фермерские продукты и старинные закваски</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn primary">Смотреть меню</a>
+                <a href="#about" class="btn secondary">Наша история</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature reveal">
+            <div class="icon-box"><i class='bx bxs-time-five'></i></div>
+            <h3>Всегда горячее</h3>
+            <p>Выпекаем малые партии каждые 3 часа</p>
+        </div>
+        <div class="feature reveal">
+            <div class="icon-box"><i class='bx bxs-leaf'></i></div>
+            <h3>100% Organic</h3>
+            <p>Без ГМО, красителей и консервантов</p>
+        </div>
+        <div class="feature reveal">
+            <div class="icon-box"><i class='bx bxs-heart'></i></div>
+            <h3>Ручная работа</h3>
+            <p>Каждое изделие создано руками мастера</p>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="section-title" data-aos="fade-up">
+            <span>Вкусно и полезно</span>
+            <h2>Наши шедевры</h2>
+        </div>
+
+        <div class="menu-items">
+            <div class="menu-card reveal" data-aos="fade-up">
+                <div class="card-img steam-container">
+                    <div class="steam">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec" alt="Ржаной хлеб">
+                    <span class="tag">Полезно</span>
+                </div>
+                <div class="card-info">
+                    <h3>Ржаной на закваске</h3>
+                    <p>Без дрожжей, ферментирован 24 часа</p>
+                    <div class="card-footer">
+                        <span class="price">90 сом</span>
+                        <button class="add-btn"><i class='bx bx-plus'></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card reveal" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a" alt="Улитка с изюмом">
+                </div>
+                <div class="card-info">
+                    <h3>Улитка с кремом</h3>
+                    <p>Нежный заварной крем и отборный изюм</p>
+                    <div class="card-footer">
+                        <span class="price">110 сом</span>
+                        <button class="add-btn"><i class='bx bx-plus'></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card reveal" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff" alt="Круассан">
+                    <span class="tag">Хит</span>
+                </div>
+                <div class="card-info">
+                    <h3>Круассан классический</h3>
+                    <p>Настоящее сливочное масло 82.5%</p>
+                    <div class="card-footer">
+                        <span class="price">150 сом</span>
+                        <button class="add-btn"><i class='bx bx-plus'></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card reveal" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73" alt="Багет">
+                </div>
+                <div class="card-info">
+                    <h3>Французский багет</h3>
+                    <p>Длительная ферментация, хрустящая корочка</p>
+                    <div class="card-footer">
+                        <span class="price">120 сом</span>
+                        <button class="add-btn"><i class='bx bx-plus'></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card reveal" data-aos="fade-up" data-aos-delay="400">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f" alt="Пончики">
+                </div>
+                <div class="card-info">
+                    <h3>Пончик с глазурью</h3>
+                    <p>Воздушное тесто и ягодная начинка</p>
+                    <div class="card-footer">
+                        <span class="price">80 сом</span>
+                        <button class="add-btn"><i class='bx bx-plus'></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d" alt="Наша кухня">
+            </div>
+            <div class="about-text reveal">
+                <h2>Пекарня с душой</h2>
+                <p>Мы верим, что хлеб — это не просто еда, а уют в вашем доме. С 2020 года мы оттачиваем мастерство, чтобы вы могли наслаждаться вкусом как в детстве.</p>
+                <ul class="check-list">
+                    <li><i class='bx bx-check-double'></i> Собственная закваска</li>
+                    <li><i class='bx bx-check-double'></i> Без использования химии</li>
+                    <li><i class='bx bx-check-double'></i> Доставка по всему городу</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-box">
+                <h3>Контакты</h3>
+                <p><i class='bx bxs-map'></i> ул. Абдыкадырова 15, Ош</p>
+                <p><i class='bx bxs-phone'></i> +996 708 93 33 89</p>
+            </div>
+            <div class="footer-box">
+                <h3>Режим работы</h3>
+                <p>Пн-Вс: 07:00 — 22:00</p>
+                <p>Свежая выпечка: 07:00, 12:00, 17:00</p>
+            </div>
+            <div class="footer-box">
+                <h3>Мы в соцсетях</h3>
+                <div class="socials">
+                    <a href="https://youtu.be/cLOT0APQzDs?si=imWUPEnIZPLfO2Hr"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="#"><i class='bx bxl-whatsapp'></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">2026 Пекарня №1 в городе Ош от мастера . Все права защищены.</p>
+    </footer>
+
+
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registerForm">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Пароль" required>
+                <button type="submit" class="btn primary">Создать аккаунт</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Пароль" required>
+                <button type="submit" class="btn primary">Войти</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
